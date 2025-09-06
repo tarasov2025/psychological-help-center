@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - Центр психологии и консультирования</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/accessible.css" id="accessible-theme" disabled>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Центр психологии и консультирования</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="specialists.html">Специалисты</a></li>
+                    <li><a href="articles.html">Статьи</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Вход</a>
+                <a href="register.html" class="btn btn-primary">Регистрация</a>
+            </div>
+            <div class="accessibility-controls">
+                <button id="theme-toggle" aria-label="Переключить тему для слабовидящих">Для слабовидящих</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+        <section class="registration-section">
+            <div class="container">
+                <div class="form-container">
+                    <h2>Регистрация</h2>
+                    <form id="registrationForm" action="server/auth/register.php" method="POST" novalidate>
+                        <div class="form-group">
+                            <label for="firstName">Имя *</label>
+                            <input type="text" id="firstName" name="first_name" required>
+                            <span class="error-message" id="firstNameError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName">Фамилия *</label>
+                            <input type="text" id="lastName" name="last_name" required>
+                            <span class="error-message" id="lastNameError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone">
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="password">Пароль *</label>
+                            <input type="password" id="password" name="password" required>
+                            <span class="error-message" id="passwordError"></span>
+                            <small class="hint">Пароль должен содержать минимум 6 символов, включая заглавные и строчные буквы, а также цифры</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="confirmPassword">Подтверждение пароля *</label>
+                            <input type="password" id="confirmPassword" name="confirm_password" required>
+                            <span class="error-message" id="confirmPasswordError"></span>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="agreement" name="agreement" required>
+                            <label for="agreement">Я согласен с <a href="#" target="_blank">политикой конфиденциальности</a> *</label>
+                            <span class="error-message" id="agreementError"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">Зарегистрироваться</button>
+                    </form>
+                    
+                    <div class="form-footer">
+                        <p>Уже есть аккаунт? <a href="login.html">Войти</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Центр психологии и консультирования</h3>
+                    <p>Помогаем людям с 2010 года</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>Телефон: +7 (XXX) XXX-XX-XX</p>
+                    <p>Email: info@psychology-center.ru</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Адрес</h4>
+                    <p>г. Москва, ул. Примерная, д. 10</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Центр психологии и консультирования. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипты для валидации формы -->
+    <script>
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            // Сброс ошибок
+            clearErrors();
+            
+            // Получаем значения полей
+            const firstName = document.getElementById('firstName').value.trim();
+            const lastName = document.getElementById('lastName').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            const agreement = document.getElementById('agreement').checked;
+            
+            let isValid = true;
+            
+            // Валидация имени
+            if (firstName.length < 2) {
+                showError('firstNameError', 'Имя должно содержать минимум 2 символа');
+                isValid = false;
+            }
+            
+            // Валидация фамилии
+            if (lastName.length < 2) {
+                showError('lastNameError', 'Фамилия должна содержать минимум 2 символа');
+                isValid = false;
+            }
+            
+            // Валидация email
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                showError('emailError', 'Введите корректный email');
+                isValid = false;
+            }
+            
+            // Валидация пароля
+            if (password.length < 6) {
+                showError('passwordError', 'Пароль должен содержать минимум 6 символов');
+                isValid = false;
+            } else if (!/(?=.*[a-z])(?=.*[A-Z])(?=.*\d)/.test(password)) {
+                showError('passwordError', 'Пароль должен содержать хотя бы одну заглавную букву, одну строчную букву и одну цифру');
+                isValid = false;
+            }
+            
+            // Валидация подтверждения пароля
+            if (password !== confirmPassword) {
+                showError('confirmPasswordError', 'Пароли не совпадают');
+                isValid = false;
+            }
+            
+            // Валидация соглашения
+            if (!agreement) {
+                showError('agreementError', 'Необходимо согласиться с политикой конфиденциальности');
+                isValid = false;
+            }
+            
+            // Если форма невалидна, предотвращаем отправку
+            if (!isValid) {
+                e.preventDefault();
+            }
+        });
+        
+        function showError(elementId, message) {
+            document.getElementById(elementId).textContent = message;
+        }
+        
+        function clearErrors() {
+            const errorElements = document.querySelectorAll('.error-message');
+            errorElements.forEach(element => {
+                element.textContent = '';
+            });
+        }
+    </script>
+    <script src="js/theme-switcher.js"></script>
+</body>
+</html>

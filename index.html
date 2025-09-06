@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Центр психологии и консультирования</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/accessible.css" id="accessible-theme" disabled>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Центр психологии и консультирования</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="about.html">О центре</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="specialists.html">Специалисты</a></li>
+                    <li><a href="articles.html">Статьи</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Вход</a>
+                <a href="register.html" class="btn btn-primary">Регистрация</a>
+            </div>
+            <div class="accessibility-controls">
+                <button id="theme-toggle" aria-label="Переключить тему для слабовидящих">Для слабовидящих</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main class="main-content">
+        <section class="hero">
+            <div class="container">
+                <h2>Профессиональная помощь в решении психологических проблем</h2>
+                <p>Наши специалисты помогут вам найти пути решения сложных жизненных ситуаций и обрести внутреннее равновесие.</p>
+                <a href="contacts.html" class="btn btn-primary">Записаться на консультацию</a>
+            </div>
+        </section>
+
+        <section class="services-preview">
+            <div class="container">
+                <h2>Наши услуги</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Индивидуальное консультирование</h3>
+                        <p>Персонализированный подход к решению ваших психологических проблем.</p>
+                        <a href="services.html" class="btn btn-secondary">Подробнее</a>
+                    </div>
+                    <div class="service-card">
+                        <h3>Групповая терапия</h3>
+                        <p>Работа в группе позволяет глубже понять себя и найти поддержку.</p>
+                        <a href="services.html" class="btn btn-secondary">Подробнее</a>
+                    </div>
+                    <div class="service-card">
+                        <h3>Семейное консультирование</h3>
+                        <p>Помощь в решении семейных конфликтов и улучшении отношений.</p>
+                        <a href="services.html" class="btn btn-secondary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="specialists-preview">
+            <div class="container">
+                <h2>Наши специалисты</h2>
+                <div class="specialists-slider">
+                    <div class="specialist-card">
+                        <img src="images/specialists/specialist1.jpg" alt="Фото специалиста">
+                        <h3>Иванова<br>Мария<br>Петровна</h3>
+                        <p>Психолог, психотерапевт</p>
+                    </div>
+                    <div class="specialist-card">
+                        <img src="images/specialists/specialist2.jpg" alt="Фото специалиста">
+                        <h3>Петров<br>Сергей<br>Александрович</h3>
+                        <p>Клинический психолог</p>
+                    </div>
+                    <div class="specialist-card">
+                        <img src="images/specialists/specialist3.jpg" alt="Фото специалиста">
+                        <h3>Сидорова<br>Елена<br>Владимировна</h3>
+                        <p>Психоаналитик</p>
+                    </div>
+                </div>
+                <a href="specialists.html" class="btn btn-secondary">Все специалисты</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p>Адрес: г. Москва, ул. Примерная, д. 10</p>
+                    <p>Телефон: +7 (495) 123-45-67</p>
+                    <p>Email: info@psychocenter.ru</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Режим работы</h3>
+                    <p>Пн-Пт: 9:00 - 19:00</p>
+                    <p>Сб: 10:00 - 16:00</p>
+                    <p>Вс: выходной</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">О центре</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Центр психологии и консультирования. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/theme-switcher.js"></script>
+</body>
+</html>

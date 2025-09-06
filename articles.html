@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Статьи и материалы - Центр психологии и консультирования</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/accessible.css" id="accessible-theme" disabled>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Центр психологии и консультирования</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О центре</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="specialists.html">Специалисты</a></li>
+                    <li><a href="articles.html" class="active">Статьи</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Вход</a>
+                <a href="register.html" class="btn btn-primary">Регистрация</a>
+            </div>
+            <div class="accessibility-controls">
+                <button id="theme-toggle" aria-label="Переключить тему для слабовидящих">Для слабовидящих</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main class="main-content">
+        <section class="page-header">
+            <div class="container">
+                <h1>Статьи и материалы</h1>
+            </div>
+        </section>
+
+        <section class="articles-filters">
+            <div class="container">
+                <h2>Фильтры</h2>
+                <div class="filter-group">
+                    <label for="category-filter">Категория:</label>
+                    <select id="category-filter">
+                        <option value="all">Все категории</option>
+                        <option value="anxiety">Тревожность</option>
+                        <option value="depression">Депрессия</option>
+                        <option value="relationships">Отношения</option>
+                        <option value="parenting">Родительство</option>
+                        <option value="self-esteem">Самооценка</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="date-filter">Дата публикации:</label>
+                    <select id="date-filter">
+                        <option value="all">Любая дата</option>
+                        <option value="newest">Сначала новые</option>
+                        <option value="oldest">Сначала старые</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section class="articles-list">
+            <div class="container">
+                <article class="article-card" data-category="anxiety relationships">
+                    <div class="article-info">
+                        <h3>Как справиться с тревожностью в отношениях</h3>
+                        <p class="article-date">15 мая 2025</p>
+                        <p class="article-summary">Тревожность в отношениях — распространенная проблема, которая может серьезно повлиять на качество вашей жизни. В этой статье мы рассмотрим причины такой тревожности и эффективные методы борьбы с ней.</p>
+                        <a href="#" class="btn btn-secondary">Читать далее</a>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="depression self-esteem">
+                    <div class="article-info">
+                        <h3>Повышение самооценки при депрессии</h3>
+                        <p class="article-date">3 апреля 2025</p>
+                        <p class="article-summary">Низкая самооценка часто сопутствует депрессии и может быть как причиной, так и следствием этого состояния. В статье рассматриваются практические методы восстановления уверенности в себе.</p>
+                        <a href="#" class="btn btn-secondary">Читать далее</a>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="parenting relationships">
+                    <div class="article-info">
+                        <h3>Эффективное родительство: баланс между заботой и свободой</h3>
+                        <p class="article-date">20 марта 2025</p>
+                        <p class="article-summary">Нахождение баланса между заботой о ребенке и предоставлением ему свободы — одна из главных задач родителей. Как установить здоровые границы и способствовать развитию самостоятельности ребенка?</p>
+                        <a href="#" class="btn btn-secondary">Читать далее</a>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="anxiety self-esteem">
+                    <div class="article-info">
+                        <h3>Развитие эмоциональной устойчивости</h3>
+                        <p class="article-date">10 февраля 2025</p>
+                        <p class="article-summary">Эмоциональная устойчивость — ключевой навык для преодоления жизненных трудностей. В этой статье представлены техники развития устойчивости к стрессу и негативным эмоциям.</p>
+                        <a href="#" class="btn btn-secondary">Читать далее</a>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="depression relationships">
+                    <div class="article-info">
+                        <h3>Как депрессия влияет на отношения</h3>
+                        <p class="article-date">5 января 2025</p>
+                        <p class="article-summary">Депрессия не только влияет на человека, страдающего от нее, но и на его близких. В статье рассматриваются особенности взаимодействия в паре, когда один из партнеров испытывает депрессию.</p>
+                        <a href="#" class="btn btn-secondary">Читать далее</a>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="parenting self-esteem">
+                    <div class="article-info">
+                        <h3>Формирование здоровой самооценки у детей</h3>
+                        <p class="article-date">18 декабря 2024</p>
+                        <p class="article-summary">Самооценка формируется в раннем детстве и оказывает значительное влияние на всю последующую жизнь человека. Как родителям способствовать формированию у ребенка здоровой самооценки?</p>
+                        <a href="#" class="btn btn-secondary">Читать далее</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p>Адрес: г. Москва, ул. Примерная, д. 10</p>
+                    <p>Телефон: +7 (495) 123-45-67</p>
+                    <p>Email: info@psychocenter.ru</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Режим работы</h3>
+                    <p>Пн-Пт: 9:00 - 19:00</p>
+                    <p>Сб: 10:00 - 16:00</p>
+                    <p>Вс: выходной</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">О центре</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Центр психологии и консультирования. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/theme-switcher.js"></script>
+    <script src="js/filters.js"></script>
+</body>
+</html>

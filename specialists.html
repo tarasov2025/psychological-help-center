@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Специалисты - Центр психологии и консультирования</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/accessible.css" id="accessible-theme" disabled>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Центр психологии и консультирования</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О центре</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="specialists.html" class="active">Специалисты</a></li>
+                    <li><a href="articles.html">Статьи</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Вход</a>
+                <a href="register.html" class="btn btn-primary">Регистрация</a>
+            </div>
+            <div class="accessibility-controls">
+                <button id="theme-toggle" aria-label="Переключить тему для слабовидящих">Для слабовидящих</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main class="main-content">
+        <section class="page-header">
+            <div class="container">
+                <h1>Наши специалисты</h1>
+            </div>
+        </section>
+
+        <section class="specialists-filters">
+            <div class="container">
+                <h2>Фильтры</h2>
+                <div class="filter-group">
+                    <label for="specialization-filter">Специализация:</label>
+                    <select id="specialization-filter">
+                        <option value="all">Все специалисты</option>
+                        <option value="individual">Индивидуальная терапия</option>
+                        <option value="family">Семейная терапия</option>
+                        <option value="group">Групповая терапия</option>
+                        <option value="children">Детская психология</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="experience-filter">Опыт работы:</label>
+                    <select id="experience-filter">
+                        <option value="all">Любой опыт</option>
+                        <option value="beginner">До 5 лет</option>
+                        <option value="intermediate">5-10 лет</option>
+                        <option value="expert">Более 10 лет</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section class="specialists-list">
+            <div class="container">
+                <div class="specialist-card" data-specialization="individual family" data-experience="expert">
+                    <img src="images/specialists/specialist1.jpg" alt="Фото специалиста">
+                    <div class="specialist-info">
+                        <h3>Иванова Мария Петровна</h3>
+                        <p class="specialist-title">Психолог, психотерапевт</p>
+                        <p class="specialist-experience">Опыт: 15 лет</p>
+                        <p class="specialist-description">Специализируется на индивидуальной и семейной терапии. Помогает клиентам справляться с тревожностью, депрессией и межличностными конфликтами.</p>
+                        <a href="contacts.html" class="btn btn-secondary">Записаться</a>
+                    </div>
+                </div>
+
+                <div class="specialist-card" data-specialization="group children" data-experience="intermediate">
+                    <img src="images/specialists/specialist2.jpg" alt="Фото специалиста">
+                    <div class="specialist-info">
+                        <h3>Петров Сергей Александрович</h3>
+                        <p class="specialist-title">Клинический психолог</p>
+                        <p class="specialist-experience">Опыт: 8 лет</p>
+                        <p class="specialist-description">Работает с детьми и подростками, проводит групповые терапевтические занятия. Специалист по игровой терапии.</p>
+                        <a href="contacts.html" class="btn btn-secondary">Записаться</a>
+                    </div>
+                </div>
+
+                <div class="specialist-card" data-specialization="individual group" data-experience="expert">
+                    <img src="images/specialists/specialist3.jpg" alt="Фото специалиста">
+                    <div class="specialist-info">
+                        <h3>Сидорова Елена Владимировна</h3>
+                        <p class="specialist-title">Психоаналитик</p>
+                        <p class="specialist-experience">Опыт: 12 лет</p>
+                        <p class="specialist-description">Проводит индивидуальные и групповые сессии в рамках психоаналитического подхода. Работает с глубинными психологическими проблемами.</p>
+                        <a href="contacts.html" class="btn btn-secondary">Записаться</a>
+                    </div>
+                </div>
+
+                <div class="specialist-card" data-specialization="family children" data-experience="beginner">
+                    <img src="images/specialists/specialist4.jpg" alt="Фото специалиста">
+                    <div class="specialist-info">
+                        <h3>Козлов Дмитрий Иванович</h3>
+                        <p class="specialist-title">Семейный психолог</p>
+                        <p class="specialist-experience">Опыт: 4 года</p>
+                        <p class="specialist-description">Специализируется на семейной терапии и работе с детьми. Помогает наладить коммуникацию в семье и решить детские проблемы поведения.</p>
+                        <a href="contacts.html" class="btn btn-secondary">Записаться</a>
+                    </div>
+                </div>
+
+                <div class="specialist-card" data-specialization="individual" data-experience="intermediate">
+                    <img src="images/specialists/specialist5.jpg" alt="Фото специалиста">
+                    <div class="specialist-info">
+                        <h3>Морозова Анна Сергеевна</h3>
+                        <p class="specialist-title">Психолог-консультант</p>
+                        <p class="specialist-experience">Опыт: 6 лет</p>
+                        <p class="specialist-description">Предоставляет индивидуальные консультации по вопросам личностного роста, карьерных проблем и преодоления жизненных трудностей.</p>
+                        <a href="contacts.html" class="btn btn-secondary">Записаться</a>
+                    </div>
+                </div>
+
+                <div class="specialist-card" data-specialization="group" data-experience="expert">
+                    <img src="images/specialists/specialist6.jpg" alt="Фото специалиста">
+                    <div class="specialist-info">
+                        <h3>Николаев Виктор Петрович</h3>
+                        <p class="specialist-title">Групповой терапевт</p>
+                        <p class="specialist-experience">Опыт: 10 лет</p>
+                        <p class="specialist-description">Проводит различные виды групповой терапии, включая арт-терапию и телесно-ориентированную терапию. Работает с тревожностью и депрессией.</p>
+                        <a href="contacts.html" class="btn btn-secondary">Записаться</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p>Адрес: г. Москва, ул. Примерная, д. 10</p>
+                    <p>Телефон: +7 (495) 123-45-67</p>
+                    <p>Email: info@psychocenter.ru</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Режим работы</h3>
+                    <p>Пн-Пт: 9:00 - 19:00</p>
+                    <p>Сб: 10:00 - 16:00</p>
+                    <p>Вс: выходной</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">О центре</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Центр психологии и консультирования. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/theme-switcher.js"></script>
+    <script src="js/filters.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О центре - Центр психологии и консультирования</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/accessible.css" id="accessible-theme" disabled>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Центр психологии и консультирования</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html" class="active">О центре</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="specialists.html">Специалисты</a></li>
+                    <li><a href="articles.html">Статьи</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Вход</a>
+                <a href="register.html" class="btn btn-primary">Регистрация</a>
+            </div>
+            <div class="accessibility-controls">
+                <button id="theme-toggle" aria-label="Переключить тему для слабовидящих">Для слабовидящих</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main class="main-content">
+        <section class="page-header">
+            <div class="container">
+                <h1>О центре</h1>
+            </div>
+        </section>
+
+        <section class="about-content">
+            <div class="container">
+                <div class="about-text">
+                    <h2>Наша миссия</h2>
+                    <p>Центр психологии и консультирования был основан с целью предоставления профессиональной психологической помощи людям, сталкивающимся с различными жизненными трудностями. Мы стремимся создать безопасное и поддерживающее пространство, где каждый человек может получить квалифицированную помощь и найти пути решения своих проблем.</p>
+                    
+                    <h2>История</h2>
+                    <p>Центр был открыт в 2010 году группой опытных психологов, которые видели необходимость в качественных психологических услугах. За более чем 10 лет работы мы помогли тысячам людей преодолеть трудности и улучшить качество их жизни.</p>
+                    
+                    <h2>Наши принципы</h2>
+                    <ul>
+                        <li><strong>Конфиденциальность:</strong> Все консультации строго конфиденциальны</li>
+                        <li><strong>Профессионализм:</strong> Наши специалисты имеют высшее образование и регулярно проходят обучение</li>
+                        <li><strong>Индивидуальный подход:</strong> Каждый случай уникален, поэтому мы разрабатываем персонализированные планы помощи</li>
+                        <li><strong>Этичность:</strong> Мы придерживаемся высоких этических стандартов в работе</li>
+                    </ul>
+                </div>
+                
+                <div class="about-image">
+                    <img src="images/site/interior.jpg" alt="Интерьер центра">
+                </div>
+            </div>
+        </section>
+
+        <section class="team-preview">
+            <div class="container">
+                <h2>Наша команда</h2>
+                <div class="team-members">
+                    <div class="team-member">
+                        <img src="images/specialists/specialist1.jpg" alt="Фото специалиста">
+                        <h3>Иванова Мария Петровна</h3>
+                        <p>Основатель центра, психолог</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="images/specialists/specialist2.jpg" alt="Фото специалиста">
+                        <h3>Петров Сергей Александрович</h3>
+                        <p>Руководитель отдела терапии</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="images/specialists/specialist3.jpg" alt="Фото специалиста">
+                        <h3>Сидорова Елена Владимировна</h3>
+                        <p>Ведущий специалист по групповой терапии</p>
+                    </div>
+                </div>
+                <a href="specialists.html" class="btn btn-secondary">Познакомиться со всеми специалистами</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p>Адрес: г. Москва, ул. Примерная, д. 10</p>
+                    <p>Телефон: +7 (495) 123-45-67</p>
+                    <p>Email: info@psychocenter.ru</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Режим работы</h3>
+                    <p>Пн-Пт: 9:00 - 19:00</p>
+                    <p>Сб: 10:00 - 16:00</p>
+                    <p>Вс: выходной</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="about.html">О центре</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Центр психологии и консультирования. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/theme-switcher.js"></script>
+</body>
+</html>
